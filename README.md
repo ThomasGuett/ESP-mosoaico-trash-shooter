@@ -64,6 +64,28 @@ and level are saved when a level ends.
 - Bottom: shield and hull bars. On the right, the number of cannons, with marks for fire rate
   and damage upgrades.
 
+## Sound
+
+The game has sound effects for combat, damage, power-ups and level events.
+
+## LED lights (optional, experimental)
+
+With an **Interaction module** in either slot, its six LEDs follow the game. The game plays the
+same without one. This feature has not yet been confirmed on hardware.
+
+| Moment | LEDs |
+| --- | --- |
+| Title | Slow cyan comet |
+| Level card | Fill up green |
+| Wave and boss | Number lit shows the hull: blue while the shield holds, then green, yellow, pulsing red |
+| Trash destroyed | Orange blink on the two end LEDs |
+| Shield hit / hull hit | Cyan / red flash |
+| Power-up / rank up | Flash in the power-up's colour / gold |
+| Boss warning | Pulsing red |
+| Boss destroyed, level clear | White fade, then rotating rainbow |
+| Game over | Breathing red |
+| Paused | Dim amber |
+
 ## Install
 
 You need an ESP-Mosaico in **Vibe Mode** (version 0.2.0 or newer), a USB cable and a computer
@@ -95,5 +117,5 @@ To check your download, run `shasum -a 256 -c SHA256SUMS` in this folder.
 
 ## Version
 
-0.1.0 for ESP-Mosaico (ESP32-S31). Built with [ESP-IDF](https://github.com/espressif/esp-idf)
+0.2.0 (the update tool reports the firmware as 0.1.0) for ESP-Mosaico (ESP32-S31). Built with [ESP-IDF](https://github.com/espressif/esp-idf)
 and [Raylib Lite Engine](https://github.com/espressif2022/raylib-lite-engine) 0.1.1.
